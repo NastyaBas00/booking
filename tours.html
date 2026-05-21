@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>InnGo</title>
+    <link rel="stylesheet" href="tours.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img class="logoo" src="img/згенеруй_логотип_для_готельного_бронювання_202605042007 1.png" alt="">
+
+        </div>
+
+        <nav class="nav">
+            <a href="aboutus.html">ПРО НАС</a>
+            <a href="index.html">ГОЛОВНА</a>
+            <a href="vhid.html">УВІЙТИ</a>
+        </nav>
+    </header>
+    <main class="tours-container">
+
+        <header class="tours-header">
+            <h1 class="tours-title">ТУРИ</h1>
+
+            <form class="filter-form">
+                <div class="custom-select">
+                    <div class="select-input-wrapper">
+                        <span class="filter-icon"></span>
+                        <input type="text" placeholder="Дата" readonly>
+                        <input type="hidden" name="date" value="">
+                    </div>
+                    <div class="dropdown">
+                        <div>На найближчі дні</div>
+                        <div>Цього місяця</div>
+                        <div>Літо 2026</div>
+                    </div>
+                </div>
+
+                <div class="custom-select">
+                    <div class="select-input-wrapper">
+                        <span class="filter-icon"></span>
+                        <input type="text" placeholder="Напрямок" readonly>
+                        <input type="hidden" name="direction" value="">
+                    </div>
+                    <div class="dropdown">
+                        <div>Італія</div>
+                        <div>Греція</div>
+                        <div>Франція</div>
+                    </div>
+                </div>
+
+                <div class="custom-select">
+                    <div class="select-input-wrapper">
+                        <span class="filter-icon"></span>
+                        <input type="text" placeholder="Тип туру" readonly>
+                        <input type="hidden" name="type" value="">
+                    </div>
+                    <div class="dropdown">
+                        <div>Екскурсійний</div>
+                        <div>Сімейний відпочинок</div>
+                        <div>Тур вихідного дня</div>
+                    </div>
+                </div>
+            </form>
+        </header>
+
+        <div class="tours-grid">
+            <div class="tour-card">
+                <div class="tour-image-wrapper">
+                    <img src="img/image 1107.png" alt="Карпатська Магія">
+                </div>
+                <div class="tour-info">
+                    <h2>Карпатська Магія</h2>
+                    <p class="tour-price">від 8 500 грн</p>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <div class="tour-image-wrapper">
+                    <img src="img/image 1108.png" alt="Сімейний Відпочинок У Греції">
+                </div>
+                <div class="tour-info">
+                    <h2>Сімейний Відпочинок У Греції</h2>
+                    <p class="tour-price">від 22 000 грн</p>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <div class="tour-image-wrapper">
+                    <img src="img/image 1109.png" alt="Європа за 7 днів">
+                </div>
+                <div class="tour-info">
+                    <h2>Європа за 7 днів</h2>
+                    <p class="tour-price">від 15 700 грн</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+    <script src="js.js"></script>
+</body>
+
+</html>

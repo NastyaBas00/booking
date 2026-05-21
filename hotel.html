@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>InnGo</title>
+    <link rel="stylesheet" href="hotel.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img class="logoo" src="img/згенеруй_логотип_для_готельного_бронювання_202605042007 1.png" alt="InnGo">
+        </div>
+        <nav class="nav">
+            <a href="index.html">ГОЛОВНА</a>
+            <a href="tours.html">ТУРИ</a>
+            <a href="vhid.html">УВІЙТИ</a>
+        </nav>
+    </header>
+
+    <main class="hotel-container">
+        <div class="hotel-image-section">
+            <img src="img/image 1088 (1).png" alt="Ibis Jerez De La Frontera Cadiz">
+        </div>
+
+        <div class="hotel-info-section">
+            <h1 class="hotel-title">Ibis Jerez De La Frontera Cadiz</h1>
+            <div class="hotel-actions">
+                <button class="btn-action"
+                    onclick="alert('Перенаправлення на форму бронювання...')">Забронювати</button>
+                <button class="btn-action" id="open-contacts">Контакти</button>
+                <button class="btn-action" id="open-rating">Рейтинг</button>
+            </div>
+
+            <div class="modal-overlay" id="modal-contacts">
+                <div class="modal-window">
+                    <button class="modal-close">&times;</button>
+                    <h2>📞 Контакти готелю</h2>
+                    <div class="modal-content">
+                        <p><strong>Адреса:</strong> Carretera Madrid-Cadiz Km 635, Jerez De La Frontera, Spain</p>
+                        <p><strong>Телефон:</strong> +34 956 35 11 00</p>
+                        <p><strong>Електронна пошта:</strong> info@inngo.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-overlay" id="modal-rating">
+                <div class="modal-window">
+                    <button class="modal-close">&times;</button>
+                    <h2>⭐ Рейтинг готелю</h2>
+                    <div class="modal-content">
+                        <p style="font-size: 24px; font-weight: 700; color: #ffcc00;">4.7 / 5</p>
+                        <p>На основі 1,240 відгуків користувачів платформт InnGO.</p>
+                    </div>
+                </div>
+            </div>
+
+            <script src="js.js"></script>
+</body>
+
+</html>
